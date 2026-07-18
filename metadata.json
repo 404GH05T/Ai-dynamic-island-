@@ -1,0 +1,6 @@
+{
+  "name": "AI Dynamic Island",
+  "description": "An advanced, customized, and AI-powered Dynamic Island interface with live actions, prediction engines, visual routines, and immersive AMOLED aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
